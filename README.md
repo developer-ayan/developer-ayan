@@ -1,58 +1,90 @@
-<h1 align="center"><img src="https://img.freepik.com/free-vector/colorful-banner-with-hands-working-computer-different-electronic-gadgets-devices-symbols-programming-software-development-program-coding_198278-4192.jpg" width="100%"></h1>
 
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Ayan Ahmed</h1>
-<h3 align="center">I'm A Passionate React Native and ReactJS Developer. And Freelancer From Pakistan...</h3>
+<h1 align="center">Hi 👋, I'm Ayan Ahmed</h1>
 
+<h3 align="center">Software & Technology Solutions Specialist | Building Digital Products, AI-Powered Solutions & Business Technology</h3>
 
-## 🙋‍♂️ About Me
-<!-- <div>Icons Made by <a href="https://www.freepik.com" title="Freepik">Freepik</a> From <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a></div> -->
-<!-- - 🔭 I’m currently working on **<img src="./reat.png"/>** -->
-
-- 🌱 I’m Currently Working as **React Native Developer**
-- 👯 I’m Looking To Collaborate On **OpenSource Projects**
-- 📫 How To Reach Me **ayan.ali25508@gmail.com**
-- ⚡ Fun fact **I love Coding And I'm A Quick Learner..**
-
-## 🚀 Technologies I Know
-
-- HTML, CSS, Javascript
-- FRONT END (React Native , ReactJs)
-- Styling (Tailwindcss, Material-UI, Materialize, Bootstrap Css, Sass, Styled Components)
-- Payments (Stripe , Razorpay)
-- Databases (Firebase Firestore, MongoDB)
-- Project Management (git, Github)
-- Design (Figma, Canva)
-- Deployment (Firebase, Surge, Netlify)
-<br/>
-
-## 📊 My Github Stats
-
-  <br/>
-    <a href="https://github.com/developer-ayan/github-readme-stats"><img alt="Subham Raoniar's Github Stats" src="https://github-readme-stats.vercel.app/api?username=developer-ayan&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <a href="https://github.com/developer-ayan/github-readme-stats"><img alt="Developer Ayan Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=developer-ayan&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" /></a>
-  <br/>
-  <b>Note:</b> Top Languages Is only a metric of the languages my public code consists of and doesn't reflect experience or skill Level..
-
-
-<br/>
-<br/>
-
-<a href="https://github.com/developer-ayan/github-readme-activity-graph"><img alt="Ayan ahmed Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=developer-ayan&bg_color=0D1117&color=5BCDEC&line=5BCDEC&point=FFFFFF&hide_border=true" /></a>
-
-<br/>
-<br/>
-
-## Connect with me:
-<p align="left">
-
-<a href = "https://www.linkedin.com/in/ayan-ahmed-724b53226/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/></a>
-<a href = "https://www.instagram.com/ayan_aley/"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
-<a href = "https://www.facebook.com/ayan.ail.98"><img src="https://img.icons8.com/color/48/000000/facebook.png"/></a>
-
+<p align="center">
+  I work with businesses, founders, and teams to turn ideas, challenges, and business requirements into practical technology solutions.
 </p>
 
-## ❤ Views and Followers
-<a href="https://github.com/Meghna-DAS/github-profile-views-counter">
-    <img src="https://komarev.com/ghpvc/?username=developer-ayan">
-</a>
-<a href="https://github.com/developer-ayan?tab=followers"><img src="https://img.shields.io/github/followers/developer-ayan?label=Followers&style=social" alt="GitHub Badge"></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ayan-ahmed-724b53226/">LinkedIn</a> •
+  <a href="https://github.com/developer-ayan">GitHub</a>
+</p>
+
+## About Me
+
+I'm passionate about technology, software development, and solving real-world business challenges through digital solutions.
+
+My work involves understanding business requirements, developing digital products, improving existing systems, and exploring ways technology can make businesses more efficient.
+
+I enjoy working across different areas of technology, collaborating with teams, discussing ideas, and turning concepts into functional and scalable solutions.
+
+- Building software and digital solutions for real-world challenges
+- Exploring AI, intelligent automation, and emerging technologies
+- Interested in business technology and digital transformation
+- Experienced in web and mobile application development
+- Enjoy collaborating with founders, teams, and technology professionals
+- Always learning, building, and exploring new ideas
+
+## What I Work On
+
+- Business & Technology Solutions
+- Custom Software Development
+- AI-Powered Applications
+- Business Process Automation
+- Web & Mobile Applications
+- Digital Product Development
+- System Architecture & API Development
+- Technology Integration & Optimization
+
+## Technical Skills
+
+**Programming & Development**
+- JavaScript, TypeScript, Python
+- React, React Native, Node.js
+- HTML, CSS
+
+**Backend & Databases**
+- Express.js, REST APIs
+- MongoDB, Firebase, SQL
+
+**UI & Design**
+- Tailwind CSS, Material UI, Bootstrap
+- Sass, Styled Components
+- Figma, Canva
+
+**Tools & Platforms**
+- Git, GitHub, Postman
+- Firebase, Netlify
+- Stripe, Razorpay
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=developer-ayan&show_icons=true&theme=react&hide_border=true&bg_color=0D1117" alt="Ayan's GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=developer-ayan&layout=compact&theme=react&hide_border=true&bg_color=0D1117" alt="Ayan's Most Used Languages" />
+</p>
+
+## Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/ayan-ahmed-724b53226/">
+    <img src="https://img.icons8.com/fluent/48/000000/linkedin.png" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/ayan_aley/">
+    <img src="https://img.icons8.com/fluent/48/000000/instagram-new.png" alt="Instagram" />
+  </a>
+  <a href="https://www.facebook.com/ayan.ail.98">
+    <img src="https://img.icons8.com/color/48/000000/facebook.png" alt="Facebook" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=developer-ayan&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/developer-ayan?label=Followers&style=social" alt="GitHub Followers" />
+</p>
+
+<p align="center">
+  <i>Building technology that solves problems and creates value.</i>
+</p>
